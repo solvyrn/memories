@@ -1,0 +1,21 @@
+{
+    "name": "web",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "lint": "eslint .",
+        "typecheck": "tsc --noEmit",
+        "start": "next start"
+    },
+    "dependencies": {
+        "@memories/config": "workspace:*",
+        "@memories/shared": "workspace:*",
+        "next": "^16.2.12",
+        "react": "^19.2.8",
+        "react-dom": "^19.2.8"
+    },
+    "devDependencies": {
+        "@types/node": "26.1.2",
+        "@types/react": "19.2.17"
+    }
+}
