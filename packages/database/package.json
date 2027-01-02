@@ -19,6 +19,7 @@
         "@memories/config": "workspace:*"
     },
     "devDependencies": {
-        "prisma": "^7.9.1"
+        "prisma": "^7.9.1",
+        "dotenv": "18.0.10"
     }
 }

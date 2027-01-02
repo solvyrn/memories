@@ -1,7 +1,4 @@
-if (process.env.NODE_ENV !== "production") {
-    await import("dotenv/config");
-}
-
 import { app } from "./app";
+import env from "./config/env";
 
-app.listen(5000);
+app.listen(env.PORT);

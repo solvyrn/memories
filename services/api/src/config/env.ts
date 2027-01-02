@@ -1,4 +1,4 @@
-import { cleanEnv, port, str } from "envalid";
+import { cleanEnv, port, str, url } from "envalid";
 
 export default cleanEnv(process.env, {
     PORT: port({ default: 5000 }),
@@ -6,4 +6,5 @@ export default cleanEnv(process.env, {
         choices: ["development", "production", "test"],
         default: "development",
     }),
+    DATABASE_URL: url(),
 });

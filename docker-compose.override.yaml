@@ -1,19 +1,4 @@
 services:
-  api:
-    build:
-      target: base
-    command: pnpm --filter api dev
-    volumes:
-      - ./services/api/src:/app/services/api/src
-      - ./packages:/app/packages
-  
-  web:
-    build:
-      target: base
-    command: pnpm --filter web dev
-    volumes:
-      - ./services/web/src:/app/services/web/src
-      - ./packages:/app/packages
   db:
     ports:
       - "127.0.0.1:5432:5432"
