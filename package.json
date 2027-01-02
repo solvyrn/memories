@@ -23,7 +23,8 @@
         "lint-staged": "^17.2.0",
         "prettier": "3.9.6",
         "turbo": "^2.10.5",
-        "typescript": "^6.0.3"
+        "typescript": "^6.0.3",
+        "vitest": "^4.1.10"
     },
     "lint-staged": {
         "services/api/**/*.{ts,tsx}": "pnpm --filter api exec eslint --fix",

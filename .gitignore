@@ -15,10 +15,8 @@ build
 
 packages/database/src/generated
 
-.env
-.env.local
-.env.*.local
-packages/database/.env
+.env*
+!.env.example
 
 *.log
 npm-debug.log*

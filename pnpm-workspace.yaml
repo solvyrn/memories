@@ -2,7 +2,8 @@ packages:
   - "services/*"
   - "packages/*"
 allowBuilds:
-  '@prisma/engines': true
+  "@prisma/engines": true
+  "@memories/database": false
   esbuild: false
   prisma: true
   sharp: false

@@ -1,5 +1,6 @@
 {
     "name": "api",
+    "type": "module",
     "scripts": {
         "dev": "tsx watch src/server.ts",
         "build": "tsc",
@@ -13,10 +14,10 @@
         "@memories/shared": "workspace:*",
         "dotenv": "^17.4.2",
         "envalid": "^8.2.0",
-        "express": "^5.2.1"
+        "express": "^5.2.1",
+        "tsx": "^4.23.1"
     },
     "devDependencies": {
-        "@types/express": "^5.0.6",
-        "tsx": "^4.23.1"
+        "@types/express": "^5.0.6"
     }
 }

@@ -9,11 +9,11 @@ group "default" {
 target "api" {
     context    = "."
     dockerfile = "services/api/Dockerfile"
-    tags       = ["memories/api:${TAG}"]
+    tags       = ["ghcr.io/solvyrn/memories/api:${TAG}"]
 }
 
 target "web" {
     context    = "."
     dockerfile = "services/web/Dockerfile"
-    tags       = ["memories/web:${TAG}"]
+    tags       = ["ghcr.io/solvyrn/memories/web:${TAG}"]
 }
